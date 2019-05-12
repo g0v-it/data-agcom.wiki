@@ -8,10 +8,10 @@ You can also navigate the knowledge base using the [interactive data web browser
 
 Knowledge base hosting providede by the [Copernicani Association](https://coperncani.it)
 
-# Example queries
+# Examples
 
-- Persone che parlano di più in TV ( somma non pesata dei tempi di parola)
-- Partiti e istituzioni in TV ( somma non pesata dei tempi di parola)
-- Chi viene più ascoltato in TV (Tempi di parola pesati su audience potenziale):
-- Quali editori danno più spazio alla Politica:
-- Spazi al TG1
+- [Persone che parlano di più in TV](http://yasgui.org/short/sUonrBPym) ( somma non pesata dei tempi di parola)
+- [Partiti e istituzioni in TV](http://yasgui.org/short/GsD7CK4St) ( somma non pesata dei tempi di parola)
+- [Chi viene più ascoltato in TV](http://yasgui.org/short/H-lMbfrOR) (Tempi di parola pesati su audience potenziale):
+- [Quali editori danno più spazio alla Politica](http://yasgui.org/short/p73gp5phJ)
+- [Spazi al TG1](http://yasgui.org/short/gPguAhtqr)
