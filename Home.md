@@ -9,7 +9,7 @@ You can also navigate the knowledge base using the [interactive data web browser
 Knowledge base hosting providede by the [Copernicani Association](https://coperncani.it)
 
 # Examples
-
+- [visualizzazione interattiva ultime rilevazioni](https://agcom.g0v.it) (bubble graph)
 - [Persone che parlano di più in TV](http://yasgui.org/short/sUonrBPym) ( somma non pesata dei tempi di parola)
 - [Partiti e istituzioni in TV](http://yasgui.org/short/GsD7CK4St) ( somma non pesata dei tempi di parola)
 - [Chi viene più ascoltato in TV](http://yasgui.org/short/H-lMbfrOR) (Tempi di parola pesati su audience potenziale):
