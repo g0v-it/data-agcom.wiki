@@ -6,7 +6,7 @@ The data-agcom project creates a full RDF knowledge base containing information 
 The knowledge base is compliant with RDF and Semantic Web Specification. It is possible to query the knowledge base using a standard [SPARQL 1.1 endpoint](https://data.agicom.g0v.it/sparql).
 You can also navigate the knowledge base using the [interactive data web browser](http://agcom.linkeddata.cloud/)
 
-The Knowledge Base hosting provided by the [Copernicani Association](https://coperncani.it)
+The Knowledge Base hosting provided by the [Copernicani Association](https://copernicani.it)
 
 # Examples
 
