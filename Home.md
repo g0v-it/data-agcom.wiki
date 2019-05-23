@@ -15,5 +15,5 @@ The Knowledge Base hosting provided by the [Copernicani Association](https://cop
 - [Partiti e istituzioni in TV](http://yasgui.org/short/GsD7CK4St) ( somma non pesata dei tempi di parola)
 - [Chi viene più ascoltato in TV](http://yasgui.org/short/H-lMbfrOR) (Tempi di parola pesati su audience potenziale):
 - [Quali editori danno più spazio alla Politica](http://yasgui.org/short/p73gp5phJ)
-- [Spazi al TG1](http://yasgui.org/short/gPguAhtqr)
+- [Spazi al TG1](http://yasgui.org/short/oj9Ph_JD8)
 - [Confronto presenze giornaliere in tv tra vicepremier](http://yasgui.org/short/w3BDHqOQl)
